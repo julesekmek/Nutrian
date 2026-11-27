@@ -13,7 +13,8 @@
     "db:types": "npx supabase@2 gen types typescript --local > src/lib/database.types.ts",
     "icons": "node scripts/generate-icons.mjs",
     "check:secrets": "node scripts/check-secrets.mjs",
-    "dev:local": "sh scripts/dev-local.sh"
+    "dev:local": "sh scripts/dev-local.sh",
+    "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

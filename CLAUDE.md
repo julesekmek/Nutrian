@@ -76,7 +76,7 @@ npm run check:secrets  # vérifie qu'aucun secret n'est suivi par Git (aussi en 
 - Les accès Supabase vivent uniquement dans `.env` (ignoré par Git). `.env.example` liste les noms sans valeurs.
 - `SUPABASE_URL` et `SUPABASE_ANON_KEY` sont lus côté serveur uniquement (aucune variable `NEXT_PUBLIC_`).
 - La clé `service_role` n'est utilisée nulle part : ne jamais l'ajouter au code, au navigateur ni à Render.
-- Ne jamais recopier une clé dans le code, la doc, les logs ou un message. Le hook pre-commit lance `npm run check:secrets`.
+- Ne jamais recopier une clé dans le code, la doc, les logs ou un message. Le hook pre-commit versionné (`.githooks/pre-commit`, activé par `npm install`) lance `npm run check:secrets`.
 
 ## Pièges connus
 
