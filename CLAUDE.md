@@ -7,6 +7,7 @@ Web app mobile d'abord (390 px de référence, installable en PWA) pour un sport
 - Source de vérité produit : `docs/cadrage-produit.md`
 - Choix faits sans validation : `docs/DECISIONS.md` (à compléter à chaque hypothèse)
 - Idées pour la suite : `docs/BACKLOG.md`
+- Reprise de projet (préférences de Jules, état, avancement du cadrage, questions ouvertes) : `docs/REPRISE.md` — à tenir à jour en fin de session
 
 ## Stack
 

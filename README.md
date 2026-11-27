@@ -22,3 +22,4 @@ Pour travailler sur une base locale jetable (Docker) : `npx supabase start` puis
 - [docs/cadrage-produit.md](docs/cadrage-produit.md) : cadrage produit
 - [docs/DECISIONS.md](docs/DECISIONS.md) : hypothèses et choix
 - [docs/BACKLOG.md](docs/BACKLOG.md) : prochaines itérations
+- [docs/REPRISE.md](docs/REPRISE.md) : reprendre le projet (état, cadrage, questions ouvertes) et [prompt de reprise](docs/PROMPT-REPRISE.md)
